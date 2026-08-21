@@ -5,7 +5,7 @@
 - Nosso projeto foca em mostrar como cada tip0o de luz da Unity reage em relação ao ambiente.
 
 ##Link do Projeto
-https://github.com/MariaCaetanoRizzo/luzaral-2026-08-21_07-55-03
+- https://github.com/MariaCaetanoRizzo/luzaral-2026-08-21_07-55-03
 
 ## Sumário
 - [Descrição do desenvolvimento do teste dos diversos tipos de luz](https://github.com/MariaCaetanoRizzo/Luzaral/wiki/Descri%C3%A7%C3%A3o-do-desenvolvimento#descri%C3%A7%C3%A3o-do-desenvolvimento-do-teste-dos-diversos-tipos-de-luz)
