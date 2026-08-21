@@ -3,6 +3,10 @@
 - Repositório para mandar e criar os projetos da aula de LP
 - Alunos produtores do projeto: Arthur Paixão Serafim, Maria Caetano Rizzo, Rihan de Jesus
 - Nosso projeto foca em mostrar como cada tip0o de luz da Unity reage em relação ao ambiente.
+
+##Link do Projeto
+https://github.com/MariaCaetanoRizzo/luzaral-2026-08-21_07-55-03
+
 ## Sumário
 - [Descrição do desenvolvimento do teste dos diversos tipos de luz](https://github.com/MariaCaetanoRizzo/Luzaral/wiki/Descri%C3%A7%C3%A3o-do-desenvolvimento#descri%C3%A7%C3%A3o-do-desenvolvimento-do-teste-dos-diversos-tipos-de-luz)
 - [Configuração 1](https://github.com/MariaCaetanoRizzo/Luzaral/wiki/Descri%C3%A7%C3%A3o-do-desenvolvimento#configura%C3%A7%C3%A3o-1)
